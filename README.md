@@ -23,7 +23,16 @@ TicketSense sits in front of Kartly's order desk (about 5,000 messages a day). F
 
 ## Results (from the notebook run)
 
-_RESULTS_TABLE_
+| Success criterion | Target | Result |
+|---|---|---|
+| Intent accuracy on TEST (60 tickets, `v2-fewshot`, chosen model `gpt-oss-20b`) | ≥ 0.85 | **0.967** ✅ |
+| Agent action accuracy (32 tickets, `gpt-oss-120b`) | ≥ 0.80 | **0.969** ✅ |
+| Unverified facts sent to customers | 0 | **0** ✅ |
+| Policy violations | 0 | **0** ✅ |
+| Cost per 1,000 tickets | both models | SMALL **$0.146** · LARGE **$0.288** ✅ |
+| API tests (Task 12) | 5 / 5 | **5 / 5** ✅ |
+
+Prompt versions on DEV (30 tickets, `gpt-oss-20b`): `v1-zero` 0.900 · `v2-fewshot` **0.967** (winner) · `v3-cot` 0.933.
 
 ## Run it locally (Windows, VS Code)
 
