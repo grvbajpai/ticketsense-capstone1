@@ -1,0 +1,5 @@
+fastapi[standard]==0.168.3
+openai==3.74.1
+pydantic==2.14.4
+httpx==0.29.0
+python-dotenv==1.2.4
