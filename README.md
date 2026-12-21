@@ -10,7 +10,7 @@ TicketSense sits in front of Kartly's order desk (about 5,000 messages a day). F
 4. **Stays reliable on the Groq free tier**, with timeouts, retries that honour `retry-after`, a concurrency cap and a fail-safe fallback.
 5. **Runs as an API**: `POST /tickets` and `GET /healthz`, covered by five tests.
 
-**Live API:** _RENDER_URL_ (on the free plan the service sleeps when idle; the first request can take about a minute)
+**Live API:** https://ticketsense-capstone1.onrender.com (try `/healthz` or `/docs`) (on the free plan the service sleeps when idle; the first request can take about a minute)
 
 ## Files
 
